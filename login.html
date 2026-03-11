@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+</head>
+
+<body>
+
+<h2>Login</h2>
+
+<input type="text" id="email" placeholder="Email"><br><br>
+<input type="password" id="password" placeholder="Password"><br><br>
+
+<button onclick="login()">Login</button>
+
+<p id="message"></p>
+
+<script>
+
+function login(){
+
+let email = document.getElementById("email").value;
+let password = document.getElementById("password").value;
+
+if(email === "admin@gmail.com" && password === "1234"){
+document.getElementById("message").innerHTML = "Login Success";
+}else{
+document.getElementById("message").innerHTML = "Email ou mot de passe incorrect";
+}
+
+}
+
+</script>
+
+</body>
+</html>
